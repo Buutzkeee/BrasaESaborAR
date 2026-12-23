@@ -669,8 +669,8 @@ async function abrirPrato(i){
 
     const mv = el('model-viewer',{
       src:p.modelo, alt:'Modelo 3D ilustrativo: '+p.nome,
-      ar:'', 'ar-modes':'webxr scene-viewer quick-look', 'ar-placement':'floor',
-      'camera-controls':'', 'auto-rotate':'', 'touch-action':'pan-y',
+      ar:'', 'ar-modes':'webxr scene-viewer quick-look', 'ar-placement':'floor', 'ar-scale':'fixed',
+      'camera-controls':'', 'touch-action':'pan-y',
       scale:`${p.escala} ${p.escala} ${p.escala}`,
       'camera-orbit':p.angulo, 'shadow-intensity':'1', exposure:'1'
     });
