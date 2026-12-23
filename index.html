@@ -496,7 +496,7 @@ const CONFIG = {
 
 /* =====================================================
    PRATOS E MODELOS 3D
-   modelo: "https://mint.gg/models/classic-cheeseburger.glb", o model-viewer gera um.
+   modelo: BASE_3D+"burger-v02.glb", o model-viewer gera um.
    escala: ajusta o tamanho na mesa. Com o modelo real já em metros, use 1.
    Os arquivos precisam estar em HTTPS e permitir acesso de outros sites (CORS).
    ===================================================== */
@@ -506,22 +506,22 @@ const BURGER_DUPLO = 'https://cdn.jsdelivr.net/gh/Ridmi1012/menu-ar-project@a0f2
 const PRATOS = [
   { nome:"Clássico da Brasa", cat:"Hambúrgueres", preco:34.9,
     desc:"Blend bovino, queijo derretido, alface e molho da casa no pão com gergelim.",
-    modelo: "https://mint.gg/models/classic-cheeseburger.glb", usdz:'', escala:0.08, angulo:"30deg 70deg auto" },
+    modelo: BURGER_DUPLO, usdz:'', escala:1, angulo:"30deg 70deg auto" },
   { nome:"Duplo Fogo", cat:"Hambúrgueres", preco:46.9,
     desc:"Dois blends, queijo, tomate, alface e cebola roxa no pão tostado.",
-    modelo: "https://mint.gg/models/club-sandwich.glb", usdz:'', escala:0.08, angulo:"15deg 78deg auto" },
+    modelo: BASE_3D+"sanduiche-batatas-v03.glb", usdz:'', escala:1, angulo:"15deg 78deg auto" },
   { nome:"Sanduíche no Prato", cat:"Pratos", preco:38.9,
     desc:"Pão dourado na chapa, recheio generoso e salada, servido no prato.",
-    modelo: "https://mint.gg/models/grilled-ribeye-steak.glb", usdz:'', escala:0.08, angulo:"20deg 55deg auto" },
+    modelo: BASE_3D+"bife-tabua-v03.glb", usdz:'', escala:1, angulo:"20deg 55deg auto" },
   { nome:"Prime Rib na Tábua", cat:"Pratos", preco:89.9,
     desc:"Corte com osso, selado na brasa e servido na tábua de madeira.",
-    modelo: "https://mint.gg/models/cheese-pizza-slice.glb", usdz:'', escala:0.08, angulo:"25deg 55deg auto" },
+    modelo: BASE_3D+"pudim-v03.glb", usdz:'', escala:1, angulo:"25deg 55deg auto" },
   { nome:"Pudim da Casa", cat:"Sobremesas", preco:18.9,
     desc:"Pudim de leite cremoso com calda de caramelo.",
-    modelo: "https://mint.gg/models/margherita-pizza.glb", usdz:'', escala:0.08, angulo:"30deg 65deg auto" },
+    modelo: BASE_3D+"bolo-chocolate-morangos-v03.glb", usdz:'', escala:1, angulo:"30deg 65deg auto" },
   { nome:"Bolo de Chocolate com Morango", cat:"Sobremesas", preco:29.9,
     desc:"Bolo de chocolate coberto de morangos frescos, para dividir.",
-    modelo: "https://mint.gg/models/classic-cheeseburger.glb", usdz:'', escala:0.08, angulo:"30deg 50deg auto" }
+    modelo: BURGER_DUPLO, usdz:'', escala:1, angulo:"30deg 50deg auto" }
 ];
 
 /* Imagens dos cartões e do topo (geradas a partir dos modelos 3D). Troque por fotos reais se quiser. */
