@@ -272,6 +272,20 @@ h3{font-size:1.15rem}
 body{font-size:1rem;line-height:1.6}
 section{padding-top:4.5rem;padding-bottom:4.5rem}
 .prato img{height:260px}
+
+/* ===== Redesign conversão mobile ===== */
+:root{--carvao:#0d0a08;--brasa:#e85d26;--brasa-viva:#ff8a4c;--ouro:#e8c07a;--creme:#faf3e7}
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(232,93,38,.22),transparent),#0d0a08}
+.pratos{gap:1.4rem}
+.prato{border-radius:20px}
+.prato img{height:230px}
+@media(max-width:640px){
+ .pratos{grid-template-columns:1fr}
+ .prato img{height:210px}
+ h1{font-size:2rem!important} h2{font-size:1.7rem!important}
+ section{padding:3rem 1.1rem}
+ .btn{width:100%;min-height:3.4rem}
+}
 </style>
 </head>
 <body>
