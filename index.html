@@ -287,6 +287,7 @@ body{background:radial-gradient(1200px 600px at 80% -10%,rgba(232,93,38,.22),tra
  .btn{width:100%;min-height:3.4rem}
 }
 </style>
+<script>addEventListener('error',function(e){if(e.target.tagName==='IMG')e.target.classList.add('sem-foto')},true)</script>
 </head>
 <body>
 
@@ -917,5 +918,15 @@ if('IntersectionObserver' in window){
 <p style="color:#bcae9c">50% para começar e deixar no ar · 50% só na entrega · Renovação anual R$ 197</p>
 <a href="https://wa.me/5551992395284?text=Oi!%20Vi%20a%20demonstra%C3%A7%C3%A3o%20do%20card%C3%A1pio%20em%20realidade%20aumentada%20e%20quero%20uma%20amostra%20gratuita%20pro%20meu%20restaurante." style="display:inline-flex;margin-top:1.4rem;background:#25d366;color:#062b16;font-weight:800;padding:1rem 1.8rem;border-radius:999px;text-decoration:none">Quero a amostra gratuita do meu restaurante</a>
 <p style="margin-top:1rem;color:#8f8271;font-size:.9rem">Nova Web Works · Restaurante, pratos e preços de demonstração.</p></section>
+<style>
+h1,h2,h3{text-wrap:balance}.prato h3{text-transform:none;letter-spacing:0;font-size:1.3rem}
+img.sem-foto{opacity:0}
+@media(max-width:560px){
+ header .btn-topo{font-size:.8rem;padding:.5rem .8rem;min-height:40px;margin-left:auto}
+ .logo{white-space:nowrap}
+ .prato-foto{aspect-ratio:16/11}.preco{font-size:1.6rem}
+}
+</style>
+
 </body>
 </html>
